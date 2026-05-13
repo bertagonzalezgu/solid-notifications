@@ -1,4 +1,11 @@
-class NotificationService {
+interface NotificationStrategy {
+    send(message: string, recipient: string): void
+}
+
+
+
+
+/* class NotificationService {
     send(type: string, message: string, recipient: string, config?: any): void {
         if (type === 'email') {
             console.log(`Sending email to ${recipient}: ${message}`);
@@ -22,7 +29,7 @@ class NotificationService {
             console.log(`Unsupported notification type: ${type}`);
         }
     }
-}
+} */
 
 // Ús del codi
 const service = new NotificationService();
